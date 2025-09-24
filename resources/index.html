@@ -1,11 +1,60 @@
-<!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aula 05 :: TF</title>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TF Aula05 — Login e Listagem de Users</title>
+<link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-    
+<main class="container">
+<h1>TF Aula05 — Login</h1>
+
+
+<section id="login-section" class="card">
+<form id="login-form">
+<label>
+Email
+<input type="email" id="email" required />
+</label>
+<label>
+Senha
+<input type="password" id="password" required />
+</label>
+<button type="submit">Entrar</button>
+</form>
+<div id="login-error" class="error" role="alert" aria-live="polite"></div>
+</section>
+
+
+<section id="app-section" class="hidden">
+<div class="top-row">
+<div>
+<strong>Usuário logado:</strong> <span id="user-email">-</span>
+</div>
+<div>
+<label class="file-wrapper">
+<input type="file" id="image-input" accept="image/*" />
+<span>Enviar imagem</span>
+</label>
+</div>
+<div>
+<button id="logout-btn">Sair</button>
+</div>
+</div>
+
+
+<section id="users-list" class="card">
+<h2>Lista de usuários</h2>
+<div id="pagination-controls" class="pagination"></div>
+<ul id="users-ul"></ul>
+<div id="users-error" class="error" role="alert" aria-live="polite"></div>
+</section>
+</section>
+
+
+</main>
+
+
+<script type="module" src="./app.ts"></script>
 </body>
 </html>
